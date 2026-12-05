@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-05T19:41:42.831Z",
+  "source": "poe.ninja",
+  "league": {
+    "watch": "Hardcore",
+    "text": "Hardcore",
+    "slug": "hardcore"
+  },
+  "category": "currency",
+  "sourceTypes": [
+    "Currency",
+    "exchange:Currency"
+  ],
+  "updatedAt": null,
+  "items": [
+    {
+      "id": "rogues-marker",
+      "detailsId": "rogues-marker",
+      "name": "Rogue's Marker",
+      "category": "currency",
+      "sourceType": "Currency",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvSGVpc3QvSGVpc3RDb2luQ3VycmVuY3kiLCJzY2FsZSI6MX1d/335e66630d/HeistCoinCurrency.png",
+      "tradeTag": null,
+      "levelRequired": null,
+      "gemLevel": null,
+      "gemQuality": null,
+      "corrupted": null,
+      "confidenceCount": null,
+      "lowConfidence": null,
+      "tradeTypeDiscriminator": null,
+      "tradeTypeOption": null,
+      "links": null,
+      "listingCount": null,
+      "min": 0.002,
+      "mean": 0.002,
+      "max": 0.002
+    },
+    {
+      "id": "exalted-orb",
+      "detailsId": "exalted-orb",
+      "name": "Exalted Orb",
+      "category": "currency",
+      "sourceType": "Currency",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ3VycmVuY3lBZGRNb2RUb1JhcmUiLCJzY2FsZSI6MX1d/33f2656aea/CurrencyAddModToRare.png",
+      "tradeTag": null,
+      "levelRequired": null,
+      "gemLevel": null,
+      "gemQuality": null,
+      "corrupted": null,
+      "confidenceCount": null,
+      "lowConfidence": null,
+      "tradeTypeDiscriminator": null,
+      "tradeTypeOption": null,
+      "links": null,
+      "listingCount": null,
+      "min": 9,
+      "mean": 9,
+      "max": 9
+    }
+  ]
+}
