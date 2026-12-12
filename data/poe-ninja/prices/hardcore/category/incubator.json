@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-12T04:49:49.659Z",
+  "source": "poe.ninja",
+  "league": {
+    "watch": "Hardcore",
+    "text": "Hardcore",
+    "slug": "hardcore"
+  },
+  "category": "incubator",
+  "sourceTypes": [
+    "exchange:Incubator",
+    "Incubator"
+  ],
+  "updatedAt": null,
+  "items": []
+}
