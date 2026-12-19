@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2026-12-19T03:12:01.154Z",
+  "source": "poe.ninja",
+  "league": {
+    "watch": "Hardcore Covens",
+    "text": "Hardcore Covens",
+    "slug": "hardcore-covens"
+  },
+  "category": "incubator",
+  "sourceTypes": [
+    "exchange:Incubator",
+    "Incubator"
+  ],
+  "updatedAt": null,
+  "items": []
+}
