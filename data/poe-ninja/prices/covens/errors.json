@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-26T17:09:27.852Z",
+  "league": {
+    "watch": "Covens",
+    "text": "Covens",
+    "slug": "covens"
+  },
+  "errors": [
+    {
+      "source": "item",
+      "type": "DivinationCard",
+      "error": "HTTP 404"
+    },
+    {
+      "source": "item",
+      "type": "Tattoo",
+      "error": "HTTP 404"
+    },
+    {
+      "source": "item",
+      "type": "Omen",
+      "error": "HTTP 404"
+    }
+  ]
+}

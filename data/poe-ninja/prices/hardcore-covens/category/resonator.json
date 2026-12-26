@@ -1,0 +1,39 @@
+{
+  "generatedAt": "2026-12-26T17:09:27.852Z",
+  "source": "poe.ninja",
+  "league": {
+    "watch": "Hardcore Covens",
+    "text": "Hardcore Covens",
+    "slug": "hardcore-covens"
+  },
+  "category": "resonator",
+  "sourceTypes": [
+    "exchange:Resonator",
+    "Resonator"
+  ],
+  "updatedAt": null,
+  "items": [
+    {
+      "id": "powerful-chaotic-resonator",
+      "detailsId": "powerful-chaotic-resonator",
+      "name": "Powerful Chaotic Resonator",
+      "category": "resonator",
+      "sourceType": "Resonator",
+      "icon": "https://web.poecdn.com/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRGVsdmUvUmVyb2xsMngyQSIsInNjYWxlIjoxfV0/80b90b6b94/Reroll2x2A.png",
+      "tradeTag": null,
+      "levelRequired": null,
+      "gemLevel": null,
+      "gemQuality": null,
+      "corrupted": null,
+      "confidenceCount": null,
+      "lowConfidence": null,
+      "tradeTypeDiscriminator": null,
+      "tradeTypeOption": null,
+      "links": null,
+      "listingCount": null,
+      "min": 5,
+      "mean": 5,
+      "max": 5
+    }
+  ]
+}
