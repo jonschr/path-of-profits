@@ -1,0 +1,16 @@
+{
+  "generatedAt": "2027-01-02T17:42:37.591Z",
+  "source": "poe.ninja",
+  "league": {
+    "watch": "Covens",
+    "text": "Covens",
+    "slug": "covens"
+  },
+  "category": "incubator",
+  "sourceTypes": [
+    "exchange:Incubator",
+    "Incubator"
+  ],
+  "updatedAt": null,
+  "items": []
+}
